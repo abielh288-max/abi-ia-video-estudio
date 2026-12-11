@@ -1,15 +1,10 @@
-ABI AI VIDEO STUDIO — VERSIÓN 2
-
-Para probar:
-1. Extrae el ZIP.
-2. Abre index.html en Chrome.
-3. Escribe una idea y pulsa CREAR PELÍCULA AUTOMÁTICAMENTE.
-4. Descarga el plan en TXT o guarda el proyecto JSON.
-
-Para instalar como aplicación PWA:
-- Publica los archivos en un hosting HTTPS (por ejemplo Netlify).
-- Abre la dirección publicada en Chrome Android y usa el menú "Instalar aplicación" o "Añadir a pantalla de inicio".
-- En escritorio, usa el icono de instalación del navegador cuando aparezca.
+ABI AI VIDEO STUDIO V3
+1. Sube index.html, manifest.json y sw.js a la raíz del repositorio GitHub.
+2. Conserva GitHub Pages en main/(root).
+3. Abre la URL publicada y prueba Crear plan de película.
 
 IMPORTANTE:
-Esta versión prepara un plan de película, guion gráfico, personajes y prompts. No genera todavía clips reales, audio IA ni MP4 final. Para esas funciones se requiere integrar servicios de generación mediante API en un backend seguro. Nunca coloques claves API secretas en el HTML público.
+Esta versión permite elegir 2, 5, 10, 20 y 30 minutos y prepara un plan descargable.
+Todavía NO genera clips reales ni exporta una película MP4. Para eso se requiere un proveedor de video por API y un backend seguro.
+No coloques claves API en GitHub ni en index.html.
+Modo sin cobros: no introducir tarjetas ni activar pagos automáticos.
