@@ -1,0 +1,10 @@
+{
+  "name":"ABI AI VIDEO STUDIO",
+  "short_name":"ABI VIDEO",
+  "description":"Estudio de creación cinematográfica con IA de ABI INFRATECH",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#080d18",
+  "theme_color":"#090d18",
+  "icons":[]
+}
